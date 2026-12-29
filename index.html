@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="KPOPVERSE - ruang komunitas penggemar K-Pop.">
+  <title>KPOPVERSE — Fan Community</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">✦</span> KPOP<span>VERSE</span></a>
+    <nav>
+      <a href="#artists">Artists</a>
+      <a href="#feed">Community</a>
+      <a href="#about">About</a>
+    </nav>
+    <a class="join-btn" href="#feed">Explore</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">YOUR K-POP COMMUNITY</p>
+        <h1>One place.<br><span>Many fandoms.</span></h1>
+        <p class="hero-desc">Tempat berkumpul, berbagi kabar, dan merayakan idol K-Pop favoritmu bersama fans lainnya.</p>
+        <a class="primary-btn" href="#artists">Temukan Artist <span>→</span></a>
+      </div>
+      <div class="hero-art" aria-label="Dekorasi bintang dan lingkaran">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="orb">K<br><small>POP</small></div>
+        <span class="spark s1">✦</span><span class="spark s2">✧</span>
+        <span class="spark s3">✦</span><span class="spark s4">✧</span>
+        <div class="floating-note">♡ STAY CONNECTED</div>
+      </div>
+    </section>
+
+    <section class="section" id="artists">
+      <div class="section-heading">
+        <div><p class="eyebrow">FIND YOUR PEOPLE</p><h2>Popular artists</h2></div>
+        <p class="muted">Pilih komunitas favoritmu</p>
+      </div>
+      <div class="artist-grid" id="artistGrid">
+        <article class="artist-card" data-name="BTS">
+          <div class="artist-art purple">방탄소년단</div><div class="artist-info"><div><h3>BTS</h3><p>ARMY</p></div><span>↗</span></div>
+        </article>
+        <article class="artist-card" data-name="BLACKPINK">
+          <div class="artist-art pink">BLACKPINK</div><div class="artist-info"><div><h3>BLACKPINK</h3><p>BLINK</p></div><span>↗</span></div>
+        </article>
+        <article class="artist-card" data-name="SEVENTEEN">
+          <div class="artist-art blue">SEVENTEEN</div><div class="artist-info"><div><h3>SEVENTEEN</h3><p>CARAT</p></div><span>↗</span></div>
+        </article>
+        <article class="artist-card" data-name="TWICE">
+          <div class="artist-art peach">TWICE</div><div class="artist-info"><div><h3>TWICE</h3><p>ONCE</p></div><span>↗</span></div>
+        </article>
+        <article class="artist-card" data-name="TXT">
+          <div class="artist-art lilac">TOMORROW<br> X TOGETHER</div><div class="artist-info"><div><h3>TXT</h3><p>MOA</p></div><span>↗</span></div>
+        </article>
+        <article class="artist-card" data-name="ENHYPEN">
+          <div class="artist-art dark">ENHYPEN</div><div class="artist-info"><div><h3>ENHYPEN</h3><p>ENGENE</p></div><span>↗</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section community" id="feed">
+      <div class="section-heading feed-heading">
+        <div><p class="eyebrow">FROM THE COMMUNITY</p><h2>Community feed</h2></div>
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Cari postingan..."></label>
+      </div>
+      <div class="feed-layout">
+        <div class="posts" id="postList">
+          <article class="post" data-search="bts comeback album">
+            <div class="post-top"><div class="avatar av-purple">A</div><div><b>ARMY Indonesia</b><p>Komunitas BTS · 2 jam lalu</p></div><span class="post-tag">BTS</span></div>
+            <h3>Siapa yang sudah siap untuk project comeback berikutnya? 💜</h3>
+            <p class="post-text">Yuk kumpulkan teori dan rekomendasi lagu favorit kalian di sini. Jangan lupa saling menghargai pendapat sesama fans!</p>
+            <button class="like-btn" aria-label="Sukai postingan"><span>♡</span> <span class="like-count">24</span> Likes</button>
+          </article>
+          <article class="post" data-search="blackpink music video">
+            <div class="post-top"><div class="avatar av-pink">B</div><div><b>BLINK Zone</b><p>Komunitas BLACKPINK · 5 jam lalu</p></div><span class="post-tag pink-tag">BLACKPINK</span></div>
+            <h3>Music video BLACKPINK mana yang paling sering kalian tonton? 🖤💗</h3>
+            <p class="post-text">Tulis pilihan kalian dan ceritakan alasannya. Bisa jadi kita punya favorit yang sama!</p>
+            <button class="like-btn" aria-label="Sukai postingan"><span>♡</span> <span class="like-count">18</span> Likes</button>
+          </article>
+          <article class="post" data-search="seventeen concert carat">
+            <div class="post-top"><div class="avatar av-blue">C</div><div><b>CARAT Corner</b><p>Komunitas SEVENTEEN · 1 hari lalu</p></div><span class="post-tag blue-tag">SEVENTEEN</span></div>
+            <h3>Rekomendasi lagu SEVENTEEN untuk didengarkan saat belajar? 💎</h3>
+            <p class="post-text">Buat playlist bareng, yuk! Share lagu yang bikin mood jadi lebih semangat.</p>
+            <button class="like-btn" aria-label="Sukai postingan"><span>♡</span> <span class="like-count">31</span> Likes</button>
+          </article>
+        </div>
+        <aside class="side-card">
+          <p class="eyebrow">COMMUNITY NOTE</p><h3>Make it a happy place.</h3>
+          <p>Berinteraksi dengan ramah, hargai semua fandom, dan bagikan hal-hal positif.</p>
+          <div class="side-decoration">✦ ♡ ✦</div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div><p class="eyebrow">ABOUT KPOPVERSE</p><h2>Made for fans,<br>powered by passion.</h2></div>
+      <p>KPOPVERSE adalah contoh website komunitas fan-made untuk belajar HTML, CSS, dan JavaScript. Website ini bukan bagian dari Weverse atau agensi/idol yang ditampilkan.</p>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#">✦ KPOP<span>VERSE</span></a><p>Fan-made demo · Made with ♡</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
